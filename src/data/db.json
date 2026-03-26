@@ -1,0 +1,41 @@
+{
+  "products": [
+    {
+      "product": "Laptop",
+      "price": 1000,
+      "category": "Electronics",
+      "id": "kiOKeaPYlfU"
+    },
+    {
+      "product": "Laptop",
+      "price": 500,
+      "category": "Electronics",
+      "id": "zahXprTQ_ms"
+    },
+    {
+      "product": "Kellogs chocos",
+      "price": "100",
+      "category": "Cornflakes",
+      "id": "oEORBFuntM4"
+    },
+    {
+      "id": "w6jteqMpaVU",
+      "product": "dairy milk",
+      "price": "150",
+      "category": "Chocolates"
+    },
+    {
+      "id": "CUORFRZ5jgs",
+      "product": "KitKat",
+      "price": "50",
+      "category": "Chocolates"
+    },
+    {
+      "id": "S2EgY0toHZ0",
+      "product": "Hersheys",
+      "price": "200",
+      "category": "chocolate"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
